@@ -1,0 +1,1 @@
+* [뉴시니어 세대를 위한 백화점 마케팅 전략](https://github.com/Hongbi-Kim/Project/blob/bc46f38286b4e4811af24c50eb5a380fb41c8677/%EB%89%B4%EC%8B%9C%EB%8B%88%EC%96%B4%20%EC%84%B8%EB%8C%80%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%A7%88%EC%BC%80%ED%8C%85%20%EC%A0%84%EB%9E%B5.ipynb)
